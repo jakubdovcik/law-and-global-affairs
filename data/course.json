@@ -6306,6 +6306,42 @@
    "to": "koskenniemi-impunity",
    "type": "complicates",
    "note": "Punishment's shame and the shift from spectacle to expert-managed penalty."
+  },
+  {
+   "from": "miller-parity",
+   "to": "barthes-eiffel",
+   "type": "illustrates",
+   "note": "Miller's 'international community' is Barthes's projection at work: a technocrats' shorthand for a universal voice that ends up defining the dispute it claims to manage (lectures 17–18)."
+  },
+  {
+   "from": "kingsbury-gal",
+   "to": "koh-tlp",
+   "type": "responds-to",
+   "note": "Moves the engine of global legality from courts to administration, and the mood from Koh's optimism to an accountability deficit (lecture 18)."
+  },
+  {
+   "from": "chachko-heath",
+   "to": "danielsen-local-rules",
+   "type": "illustrates",
+   "note": "Sanctions are local rules with global effects in their sharpest form: national decisions with humanitarian consequences abroad and no one tasked with global welfare (lecture 19)."
+  },
+  {
+   "from": "chimni-2017",
+   "to": "danielsen-corporate",
+   "type": "complicates",
+   "note": "Chimni's capital-first account sharpens the class critique of Danielsen's legal constructivism: mobile capital (Musk leaving Delaware) can outrun rule changes (lectures 18, 21)."
+  },
+  {
+   "from": "shalakany-arbitration",
+   "to": "bedjaoui-nieo",
+   "type": "complicates",
+   "note": "Arbitrators treated concessions as contracts, not public acts, so permanent sovereignty over natural resources lost in the forums that mattered (lecture 21)."
+  },
+  {
+   "from": "borrell-statement",
+   "to": "alvarez-new-il",
+   "type": "revisits",
+   "note": "Kennedy pairs 'garden and jungle' with Álvarez's Pan-Americanism: the same pride in exporting a regional legal achievement (lecture 20)."
   }
  ],
  "themes": [

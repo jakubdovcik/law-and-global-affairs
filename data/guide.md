@@ -9,7 +9,7 @@ The syllabus moves in four big steps. Seeing them makes each reading easier to p
 
 ## how Kennedy thinks: what he stresses in class
 
-These are distilled from lectures 1–14 (see [notes](#/notes)). They are the moves he keeps making; use them in papers.
+These are distilled from lectures 1–14 and 17–23 (see [notes](#/notes)). They are the moves he keeps making; use them in papers.
 
 1. **Ask what the argument does, not whether the rule is valid.** 'Forget whether an international rule is binding; ask in what scenarios it is valid.' The 20th century moved from *validity* to *persuasion and effectiveness*. Article 38 survives as a shared vocabulary, not a science ([[mcdougal-custom]], [[icj-art38]]).
 2. **Every legal argument has an audience.** Who needs to be persuaded, and what do they care about? In the airbase parable, legality matters because Spain's government needs cover with its parliament and public. Whether anyone 'believes' is beside the point: a good argument raises the cost of resisting.
@@ -26,7 +26,13 @@ These are distilled from lectures 1–14 (see [notes](#/notes)). They are the mo
 13. **Watch for power and for the profession's autonomy.** The interwar reformers were blind to power ([[alvarez-new-il]], [[jessup-functional]], [[redslob-nationalities]]). The Nazi case shows what happens when the legal community becomes an arm of the state ([[vagts-third-reich]]).
 14. **The question he is building toward:** what does international law offer when values genuinely diverge and the post-Cold War optimism has passed? He notes that his students lean 'stabilise/restore' ([[koh-trump]], [[benvenisti-resilience]]). Which ideas survive, in whose hands, and what new frameworks are needed?
 
-**His characteristic phrases:** 'people with projects'; 'the turtle'; 'expanding the aperture'; 'in advocacy it has legs'; 'a churning moment'; 'law's power depends on the power of those who treat it as significant'.
+15. **Legalisation won because it was cheap.** Norm entrepreneurship needs no budget, so legal form spread while programmes didn't. The resulting dispersion is not neutral: it concentrates normative capacity in the North and the largest powers ([[kennedy-sg]]).
+16. **Procedure can legitimate without constraining.** GAL's accountability, Oslo's parity and sovereign equality all make unequal things look equal ([[kingsbury-gal]], [[miller-parity]]). Ask whether a reform changes who holds power or only how it is dressed.
+17. **Kinetic violence is densely regulated; almost nothing else is.** Sanctions, financial exclusion, cyber pressure and aid cuts are exercises of entitlement, so the 'real war' may run through peacetime law ([[chachko-heath]], [[kennedy-legal-expertise-war]]).
+18. **Vocabularies converge.** Those who make war speak as peacemakers; those who restrain it speak as strategic realists. Adopting the strategic vocabulary to be heard changes what you can say ([[cohn-sex-death]]).
+19. **Law was invented and can be reinvented.** His closing poll split the class between a 1918 moment (rethink the foundations) and a 1945 moment (major reform). Treat the order as a human project in process, and pluralise the story of its invention.
+
+**His characteristic phrases:** 'people with projects'; 'the turtle'; 'expanding the aperture'; 'in advocacy it has legs'; 'a churning moment'; 'law's power depends on the power of those who treat it as significant'; 'there is no such thing as the international community'; 'push control down the chain, keep responsibility out'.
 
 ## topics 1–9 in one page: the architecture and its seams
 
@@ -102,6 +108,11 @@ The individual enters through nationality ([[nottebohm]]) and criminal responsib
 
 [[koskenniemi-laws-rule-us]] widens the lens to the robust 'legal infrastructure of global capitalism'. [[chachko-heath]] shows sanctions as a fragmented, barely constrained regime complex.
 
+**What the lectures added (17–19).** Kennedy framed this stretch as three lenses on the same dispersed, legalised capability, c. 1995–2012: courts ([[koh-tlp]]), administration ([[kingsbury-gal]]) and private ordering ([[danielsen-corporate]]). The mood turns from building global law to making it accountable. Three points to carry:
+- institutions went through three phases (League unanimity, UN majority voting, 1970s–2000s dispersion), and dispersion favours whoever already has normative capacity;
+- the Secretary-General's authority rests on a myth of the international community ([[barthes-eiffel]], [[kennedy-sg]]);
+- regimes are held together by professional projects, so their politics are professional battles ([[lang-regimes]]), and law both settles ethical questions (TRIPS) and supplies the words to reopen them.
+
 ## topics 19–22 in one page: hierarchy, the local, and war
 
 **Colonialism and resistance (Topic 19).** The first group shows formal equality hiding hierarchy:
@@ -115,6 +126,8 @@ Five ways of responding, in rough order:
 3. [[rajagopal-below]]: social movements, with human rights as the only approved idiom;
 4. [[becker-lorca-bargaining]]: 'combative solidarity' inside existing regimes;
 5. [[chimni-2017]]: global imperialism and a transnational capitalist class.
+
+**What the lectures added (20–21).** Kennedy names four ways of arguing that hierarchy outlived empire: legacy (Haiti's debt), analogy (conditionality), power, and forgetting (equal-height flags at the UN). Political economy ([[chimni-2017]]) is the fifth. He reads the authors as generations: Bedjaoui and Anghie aspirational, Rajagopal and Chimni disillusioned, Becker Lorca an archaeology of what worked. The constant question is whether to work inside or outside the system. Two concrete lessons: legal form matters less than the rate of return, and arbitration's contract framing beat permanent sovereignty ([[shalakany-arbitration]]).
 
 **The local (Topic 20).** Development has moved down to the city:
 - [[eslava-local]]: Bogotá's map erases slums and the nation;
@@ -131,6 +144,8 @@ Topic 22 closes the loop:
 - [[clausewitz-on-war]]: war continues policy;
 - [[foucault-body]]: 'humanisation' as a new technique of power;
 - [[kennedy-legal-expertise-war]]: war has become a legal institution, and law its language, at the price of lost responsibility.
+
+**What the lectures added (22–23).** Law has always been organised around avoiding war, yet it also enables, justifies and manages war. IHL works as restraint and permission at once: chaplains used it as a checklist after killing, and each side reads the other's tactics as perfidy. 'Applies' can mean validity or prediction, just as 'positivism' means two incompatible things. The final lecture's point is that legalisation regulates bombing densely while leaving economic coercion, financial exclusion and cyber pressure largely permitted.
 
 **The last move of the course.** Return to Topic 1's *people with projects*. Every doctrine you have studied is a vocabulary that people use in struggle. The question for a paper is never only 'what is the rule?' but 'who uses it, against whom, and with what effect on responsibility?'
 
@@ -157,6 +172,9 @@ Topic 22 closes the loop:
 | [[koh-tlp]] ↔ [[hakimi-cogan]] | internalisation vs the end of an order |
 | [[ilc-fragmentation-phenomenon]] ↔ [[fischer-lescano-teubner]] | coordination vs collision |
 | [[clausewitz-on-war]] ↔ [[kennedy-legal-expertise-war]] | war as politics, law as war's vocabulary |
+| [[kingsbury-gal]] ↔ [[miller-parity]] | accountability as constraint vs procedure as legitimation of asymmetry |
+| [[danielsen-corporate]] ↔ [[chimni-2017]] | change the rules to change power vs capital outrunning the rules |
+| [[bedjaoui-nieo]] ↔ [[rajagopal-below]] | the new state as vehicle of liberation vs liberation from below |
 
 ## assessment notes
 
